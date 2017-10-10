@@ -12,8 +12,10 @@ Ensure that the organisation responsible for the IP of the application exists. U
 Ensure that a license appropriate to the application exists. If not, you will need to create one.
 
 To create the application in SQL, run the following code in editor2.appenberg.co.za/phpmyadmin:
+
     INSERT tapplications(`short_name`, `long_name`, `max_devices`, `licence_uuid`, `organisation_uuid`)
     VALUES (@short_name, @long_name, @max_devices, @licence_uuid, @organisation_uuid)
+
 where:
 - **@short_name** is the shortened version of the name which will be displayed in the application where space is a premium
 - **@long_name** is the full name of the app
