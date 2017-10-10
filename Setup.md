@@ -19,4 +19,4 @@ where:
 - **@long_name** is the full name of the app
 - **@max_devices** is the maximum number of devices the user can actively use the application on at any one time. The number of devices that application is unlimited but this column sets the number of usable installations of the application.
 - **@licence_uuid** is the license bound to the application.
-- **@organisation_uuid** is the organisation the owns the IP of the application.
+- **@organisation_uuid** is the organisation that owns the IP of the application.
