@@ -19,6 +19,6 @@ To create the application in SQL, run the following code in editor2.appenberg.co
 where:
 - **@short_name** is the shortened version of the name which will be displayed in the application where space is a premium
 - **@long_name** is the full name of the app
-- **@max_devices** is the maximum number of devices the user can actively use the application on at any one time. The number of devices that application is unlimited but this column sets the number of usable installations of the application.
+- **@max_devices** is the maximum number of devices the user can actively use the application on at any one time. The number of devices that application is is installed on is unlimited but this column sets the number of usable installations of the application.
 - **@licence_uuid** is the license bound to the application.
 - **@organisation_uuid** is the organisation that owns the IP of the application.
